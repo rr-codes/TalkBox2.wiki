@@ -41,6 +41,9 @@ There are three main ways of adding audio to buttons in the Configurator:
 * [Using the Audio Wizard](https://github.com/richardrobinson0924/TalkBox2/wiki/Configurator-User-Guide#the-audio-wizard)
 
 ## The Audio Wizard
+
+![add](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/Screen%20Shot%202019-04-01%20at%206.12.32%20AM.png)
+
 The Audio Wizard is the most customizable way of configuring a button. To access the Wizard, click on an empty button, or right click an existing button and select `Change`. The Wizard then guides you through the various options:
 
 1. **Choose how to add Audio**: You can either use TTS, select an existing `*.wav` file, or record your own audio. If in doubt, select TTS, which allows you to enter a phrase and select a voice. A powerful natural language generator then creates an audio file using that phrase.
