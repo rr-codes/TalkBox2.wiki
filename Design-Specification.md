@@ -23,8 +23,17 @@ The broadest organization of the system can be described by the interactions bet
 
 The overarching class diagram of these classes is presented as follows:
 
-![class](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/Main222.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/richardrobinson0924/TalkBox2/master/Images/Main222.png" width="400">
+</p>
 
+The lowest-based class is the `Main` class, as by definition it extends the `Application` class and initiates the application itself via the `start()` method, which then directly creates and displays `SplashStage`.
+
+Once in the class, the user has various options, all of which ultimately lead to the `ConfigStage` class being called using the appropriate directory. The `ConfigStage` is the most prominent stage, and consequently has the most dependencies to other classes. 
+
+The class itself populates the buttons using the deserialized `TalkBoxData` object, specifically its list of `Entry` objects. If the user intends to add data, the class creates and displays a new `AddWizardView` object, which creates or modifies an `Entry` object and adds it to the list.
+
+The only event which triggers the stage to pass control is the `Open Simulator` action, which creates a `SimulatorStage` and waits for it to be dismissed. Such stage retrieves the necessary data from the serialized file as a `TalkBoxData` object using `Entry`s.
 
 # Individual Components
 
