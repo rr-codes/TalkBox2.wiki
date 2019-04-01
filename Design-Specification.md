@@ -61,6 +61,22 @@ The `ConfigStage` is the most prominent stage, and is where the user previews an
 * Importing audio via FileChooser or Drag 'n Drop
 * Launching the simulator
 
+![config](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/config.png)
+
+The layout of the stage consists of a paginated FlowPane of `AudioButton`s, which is a class extending `Button` to provide easy access and customization for the button's properties and `TalkBoxData`, and maintaining a consistent style. Each `AudioButton` instance has a context menu, graphic, text, and drag and drop capabilities. 
+
+When a button is pressed, if the button is empty the audio is then played. Otherwise, the `AddWizardView` stage is invoked, which consists of multiple panes which extend `WizardPane` to guide the user through the creation of a button. The `AddWizardView` class provides references to each `WizardPane`, which it then uses to generate and display the wizard when called, as detailed [here](the-audio-wizard).
+
+Additionally, the user can launch the `SimulatorStage` and `CustomDataView` stages for their applicable usage. When `SimulatorStage` is called, the serialized file is saved and then retrieved by the stage.
+
+### Undo Functionality
+The Configurator also features standard Undo functionality, implemented using the Command Design Pattern. More specifically, there exists a singleton `History` class with an inner `Command` interface and a `Stack<Command>` field. The `Command` interface defines `execute()` and `undo()` methods.
+
+There are three commands which implement the undo functionality:
+* `ChangeCommand`: This command is to be used when adding or changing an `Entry` in the TalkBox. If acting to replace an existing button, it creates an internal `RemoveCommand` to handle the removal, and then adds the new `Entry`
+
+*  `RemoveCommand`: This command removes all data from the `Entry`, and moves the corresponding audio and image files to a temporary directory. When undone, the files are moved back. Upon exiting the application, the temporary files are discarded.
+
 ## The Simulator
 
 ## The Audio Wizard
