@@ -23,6 +23,8 @@ The broadest organization of the system can be described by the interactions bet
 
 The overarching class diagram of these classes is presented as follows:
 
+![class](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/Main222.png)
+
 
 # Individual Components
 
