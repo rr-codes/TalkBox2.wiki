@@ -1,6 +1,13 @@
 TalkBox is an internet-connected TTS device for both pre-set phrsases and on-the-fly generated phrases. With TalkBox Configurator, you can configure your own TalkBox device, and see how it acts with the TalkBox Simulator.
 This guide will walk you through how to use TalkBox Configurator & Simulator. Happy talking!
 
+### Table of Contents
+* [Getting Started](getting-started)
+  * [Creating a New Project](creating-a-new-project)
+  * [Opening an existing Project](opening-an-existing-project)
+* [Using the Configurator](using-the-configurator)
+  * [The Audio Wizard](the-audio-wizard)
+
 # Getting Started
 First, make sure you have the latest version of TalkBox, available [here](https://github.com/richardrobinson0924/TalkBox2/releases). Once you open the app, the Document Chooser window appears.
 
@@ -38,3 +45,11 @@ The Audio Wizard is the most customizable way of configuring a button. To access
 4. **Choose an Image**: Lastly, select an image to use for the button. If no image is selected, the default image will be used.
 
 Once you are satisfied with your choices, click `Finish` to exit the Wizard and see your newly created button.
+
+## Custom Phrase List
+The Custom Phrase List allows you to set parts of speech words (such as objects, subjects, and verbs), for use with the on-the-fly phrase generator in the TalkBox Device.
+
+To access the list, go to `Edit > Custom Phrase List`. In each tab, you can add, delete, or rearrange words. The list has the following tabs corresponding to parts of speech:
+* **Verbs:** Verbs are simply actions, such as 'run', 'eat', and 'dance'. Don't worry about plurality or tense, TalkBox handles all of that automatically.
+* **Subjects:** These reference living things and pronouns, such as 'I', 'you', 'she', 'Bob', and 'they'. Typically, the subject is the one doing the action of the verb.
+* **Objects:** A noun associated with the verb, typically prefaced with `the`, such as 'the apple'.
