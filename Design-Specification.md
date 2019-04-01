@@ -1,5 +1,15 @@
 The app is organized in various classes and structures, with the levels of organization described below.
 
+### Table of Contents
+* [Data Structure](data-structure)
+* [High Level Organization](high-level-organization)
+* [Individual Components](individual-components)
+  * [The File Chooser](the-file-chooser)
+  * [The Configurator](the-configurator)
+    * [Undo Functionality](undo-functionality)
+  * [The Simulator](the-simulator)
+  * [The Audio Wizard](the-audio-wizard)
+
 # Data Structure
 The necessary data of the application is serialized into a file as a `TalkBoxData` object, then placed in a directory with the relevant resources under the following hierarchy
 
