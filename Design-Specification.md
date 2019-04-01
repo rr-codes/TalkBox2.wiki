@@ -40,8 +40,26 @@ The only event which triggers the stage to pass control is the `Open Simulator` 
 # Individual Components
 
 ## The File Chooser
+As with most applications, TallBox presents a Document / File Chooser upon application launch:
+
+![diag1](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/sbjnksb.png)
+
+The main method immediately invokes `SplashStage`. From here, the user may
+* Open a recent file
+* Open a file from their computer
+* Create a new Configuration project
+
+For the former two options, the class creates and passes control to the `ConfigStage` class, which loads the project using its `TalkBoxData` object. For the latter option, a new `CreateConfigWizard` stage is created, which guides the user in creating a new project. Once completed, a new `TalkBoxData` object is created using the specified parameters, and `ConfigStage` is loaded similarly as the former options
 
 ## The Configurator
+The `ConfigStage` is the most prominent stage, and is where the user previews and customizes their project. From this stage, they can induce multiple actions, such as:
+* Previewing audio
+* Adding Audio
+* Removing / Changing Buttons
+* Launching the `Custom Phrase List` stage
+* Undoing previous actions
+* Importing audio via FileChooser or Drag 'n Drop
+* Launching the simulator
 
 ## The Simulator
 
