@@ -72,3 +72,7 @@ The buttons now transform into the words from the list, with each audio set tran
 **Options**: On the 4th audio set, you can set the tense of the phrase, as well as other toggle-able options.
 
 To return back to the default mode, toggle the `Custom Phrase` button again.
+
+***
+
+\* Requires internet connection.
