@@ -21,6 +21,8 @@ The broadest organization of the system can be described by the interactions bet
 * The Simulator Stage
 * The Audio Wizard stage
 
+A decision was made to refactor the program such that the Simulator was simply a stage created from the Configurator stage, resulting in a single Application class and a single `jar` file, instead of separate applications for both the Simulator and the Configurator. This refactoring was made so as to simplify the interaction for the user, as it is redundant to have two different applications for one program. As well, the Configurator and Simulator are likely to be used in conjunction.
+
 The overarching class diagram of these classes is presented as follows:
 
 <p align="center">
