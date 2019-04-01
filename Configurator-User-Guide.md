@@ -27,6 +27,14 @@ Each button consists of audio, a name, an image. If a button isn't empty, click 
 There are three main ways of adding audio to buttons in the Configurator:
 * Using `File > Import Audio Files`: From here, you can import an entire folder of audio to have each audio file fill up the buttons until there are no more files or buttons available. (_Note:_ You can select any folder, and the Configurator will only extract the `*.wav` audio files from the folder)
 * Drag 'n Drop: You can also simply drag an applicable audio file from your computer to any button to set the button's audio 
-* Using the Audio Wizard
+* [Using the Audio Wizard](https://github.com/richardrobinson0924/TalkBox2/wiki/Configurator-User-Guide#the-audio-wizard)
 
 ## The Audio Wizard
+The Audio Wizard is the most customizable way of configuring a button. To access the Wizard, click on an empty button, or right click an existing button and select `Change`. The Wizard then guides you through the various options:
+
+1. **Choose how to add Audio**: You can either use TTS, select an existing `*.wav` file, or record your own audio. If in doubt, select TTS, which allows you to enter a phrase and select a voice. A powerful natural language generator then creates an audio file using that phrase.
+2. **Select the Audio**: Depending on the option you choose, configure your preferred audio
+3. **Choose a Name**: Enter a name to be associated with this button. Most commonly, an action associated with the phrase is used.
+4. **Choose an Image**: Lastly, select an image to use for the button. If no image is selected, the default image will be used.
+
+Once you are satisfied with your choices, click `Finish` to exit the Wizard and see your newly created button.
