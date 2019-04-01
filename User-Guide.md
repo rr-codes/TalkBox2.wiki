@@ -7,6 +7,10 @@ This guide will walk you through how to use TalkBox Configurator & Simulator. Ha
   * [Opening an existing Project](opening-an-existing-project)
 * [Using the Configurator](using-the-configurator)
   * [The Audio Wizard](the-audio-wizard)
+  * [Custom Phrase List](custom-phrase-list)
+* [Using the Simulator](using-the-simulator)
+  * [Default Mode](default-mode)
+  * [Phrase Generation Mode](phrase-generation-mode)
 
 # Getting Started
 First, make sure you have the latest version of TalkBox, available [here](https://github.com/richardrobinson0924/TalkBox2/releases). Once you open the app, the Document Chooser window appears.
@@ -53,3 +57,18 @@ To access the list, go to `Edit > Custom Phrase List`. In each tab, you can add,
 * **Verbs:** Verbs are simply actions, such as 'run', 'eat', and 'dance'. Don't worry about plurality or tense, TalkBox handles all of that automatically.
 * **Subjects:** These reference living things and pronouns, such as 'I', 'you', 'she', 'Bob', and 'they'. Typically, the subject is the one doing the action of the verb.
 * **Objects:** A noun associated with the verb, typically prefaced with `the`, such as 'the apple'.
+
+# Using the Simulator
+The TalkBox Simulator is a simple and quick way to preview your TalkBox configuration, and behaves identically to a physical TalkBox Device. To open the Simulator, go to `View > Open Simulator`. There are two modes for the Simulator. When first opened, the [default mode](default-mode) is used.
+
+## Default Mode
+This is the default mode used in a TalkBox device. It simply displays each button's image and name, and when clicked, plays the corresponding audio file. To advance to the next audio set, just click the ▶️ button at the bottom.
+
+## Phrase Generation Mode*
+In addition to the default mode, TalkBox also features a Phrase Generation Mode, which uses natural language algorithms to generate a phrase from the words in the [Custom Phrase List](custom-phrase-list). To access this mode, toggle `Custom Phrase` in the Simulator.
+
+The buttons now transform into the words from the list, with each audio set transforming into a part of speech (Verb, Subject, Object, Options). When selecting a word / option, the phrase is newly generated and displayed. Once you are done customizing your phrase, click `Play` to use TTS generation to output the phrase as audio.
+
+**Options**: On the 4th audio set, you can set the tense of the phrase, as well as other toggle-able options.
+
+To return back to the default mode, toggle the `Custom Phrase` button again.
