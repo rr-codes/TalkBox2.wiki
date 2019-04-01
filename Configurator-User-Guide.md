@@ -16,3 +16,17 @@ To create a new TalkBox Project, just click `New TalkBox Directory`, which opens
 
 ## Opening an existing Project
 If you have previous talkBox projects, or a connected TalkBox device, select `Open Existing Directory` and select the Project to open it in the Configurator
+
+# Using the Configurator
+Now that you have a project opened in the Configurator, it's time to learn how to use its feature-rich capabilities.
+
+![Configurator](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/Untitled-2.png)
+
+Each button consists of audio, a name, an image. If a button isn't empty, click the button to hear its audio. If you would like to remove or change it, simply right click the button. Each button also displays its frequency; that is, the percentage of times it has been pressed in either the Simulator or TalkBox device. This is helpful in determining the priority of the buttons.
+
+There are three main ways of adding audio to buttons in the Configurator:
+* Using `File > Import Audio Files`: From here, you can import an entire folder of audio to have each audio file fill up the buttons until there are no more files or buttons available. (_Note:_ You can select any folder, and the Configurator will only extract the `*.wav` audio files from the folder)
+* Drag 'n Drop: You can also simply drag an applicable audio file from your computer to any button to set the button's audio 
+* Using the Audio Wizard
+
+## The Audio Wizard
