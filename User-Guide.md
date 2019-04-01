@@ -1,1 +1,0 @@
-Learn how to use the TalkBox Configurator & Simulator in this user guide!
