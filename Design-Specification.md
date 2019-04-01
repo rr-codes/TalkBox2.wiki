@@ -87,6 +87,21 @@ There are three commands which implement the undo functionality:
 
 *  `RemoveCommand`: This command removes all data from the `Entry`, and moves the corresponding audio and image files to a temporary directory. When undone, the files are moved back. Upon exiting the application, the temporary files are discarded.
 
+* `ImportCommand`: This command repeatedly calls `ChangeCommand` for each entry until either (a) there are no files left or (b) there are no empty `Entry`s remaining
+
+A command is called via:
+```java
+History.getInstance().execute(new FooCommand()));
+```
+and the most recent command is undone via:
+```java
+History.getInstance().undo();
+```
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/richardrobinson0924/TalkBox2/master/Images/undo.png" width="500">
+</p>
+
 ## The Simulator
 
 ## The Audio Wizard
