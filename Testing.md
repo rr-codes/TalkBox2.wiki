@@ -1,5 +1,12 @@
 The TalkBox software has multiple features that were tested vigourously.
 
+### Table of Contents
+* Introduction
+* Test Plan
+* Test Implementation
+* Controlled Parameters
+* Coverage
+
 # Introduction
 The TalkBox has many customizable features. The number of buttons displayed as well as the number of sets can be customized. With each button, you can customize them in 1 of 3 features listed:
 1. ### TTS
