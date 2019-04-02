@@ -1,5 +1,7 @@
+The TalkBox software has multiple features that were tested vigourously.
+
 # Introduction
-The TalkBox software has multiple features that allows users to customize the program to their liking. The number of buttons displayed as well as the number of sets can be customized. With each button, you can customize them in 1 of 3 features listed:
+The TalkBox has many customizable features. The number of buttons displayed as well as the number of sets can be customized. With each button, you can customize them in 1 of 3 features listed:
 1. ### TTS
 <p>
 By providing a word or a phrase, the TalkBox generates a voice using google’s TTS API to say the word or phrase (1 of 6 voices can be chosen for each word or phrase). This feature supports both an online and offline version (maryTTS).
