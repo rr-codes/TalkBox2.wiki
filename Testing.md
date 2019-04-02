@@ -16,9 +16,8 @@ The TalkBox also allows users to record audio to be implemented into one of its 
 </p>
 
 <br/>
-<p>
+
 There also exists a feature that allows users to **build sentences dynamically** given the verb, subject and object. When these 3 are given, the user can choose to format the sentence in present, past, or future tense and play it. This feature does not implement the sentence into a button on the TalkBox. 
-</p>
 
 <p>
 Each of the features that implemented audio into a TalkBox button were tested in their own class. The dynamic sentence building feature was tested in the TTS testing class.  
