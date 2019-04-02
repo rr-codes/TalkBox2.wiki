@@ -110,3 +110,7 @@ The `SimulatorStage` is launched via `View > Open Simulator` from the `ConfigSta
 ![sim](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/sim.png)
 
 ## The Audio Wizard
+The audio wizard is invoked when either a button whose `Entry == null` is clicked, or when a button is right clicked > `Change` is selected. In the wizard, the user goes through the following sequence:
+* The `IntroPane` is initially showed. Here, the user selects the method by which they wish to add audio.
+  * `TTS`: If this option is selected, the Wizard advances to the `TTSPane`, in which the user enters a phrase and selects a voice. (If disconnected from internet, the default low quality voice is used and the option is disabled)
+  * `WAV File`: In the `WavFilePane`, the user can select a pre-existing compatible `*.wav` file
