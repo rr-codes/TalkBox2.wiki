@@ -17,7 +17,7 @@ The TalkBox also allows users to record audio to be implemented into one of its 
 
 <br/>
 
-There also exists a feature that allows users to **build sentences dynamically** given the verb, subject and object. When these 3 are given, the user can choose to format the sentence in present, past, or future tense and play it. This feature does not implement the sentence into a button on the TalkBox. 
+There also exists a feature that allows users to **build sentences dynamically** given the verb, subject and object. This is the "Custom" feature on the TalkBox. When these 3 are given, the user can choose to format the sentence in present, past, or future tense and play it. This feature does not implement the sentence into a button on the TalkBox. 
 
 <p>
 Each of the features that implemented audio into a TalkBox button were tested in their own class. The dynamic sentence building feature was tested in the TTS testing class.  
@@ -79,6 +79,10 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 | testF_CSD   | Checking Storing Directory | Check functionality of browsing button  |
 | testG_CFE   | Check File Exists          | Checks if the File exists  |
 
+<p>
+</p>
+<br/>
+
 ### Testing TTS
 <p>
 Testing the TTS meant checking the audio for the different voices available provided by google's TTS API. The following table shows the test cases implemented for the TTS feature.
@@ -86,12 +90,42 @@ Testing the TTS meant checking the audio for the different voices available prov
 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
-| Test        | Acryonym                   | Functionality Tested  |
-| Test        | Acryonym                   | Functionality Tested  |
-| Test        | Acryonym                   | Functionality Tested  |
-| Test        | Acryonym                   | Functionality Tested  |
+| testH_TTS   | Text-To-Speech             | Checks if the buttons layout exists and enters the TTS wizard.  |
+| testI_TTS   | Text-To-Speech             | Enters text and plays the audio.  |
+| testJ_TTS   | Text-To-Speech             | Tests the "Previous" and "Next" buttons on the wizard.  |
+| testK_PAB   | Play Audio Button          | Plays the audio button on the Configurator app.  |
+| testL_STTS  | Save TTS                   | Saves the audio button.  |
+| testM_TTS   | Text-To-Speech             | Tests the different voices available.  |
+
+<p>
+</p>
+<br/>
 
 ### Testing Recording
 <p>
 Testing the Recording requires the tester to have a read-to-use microphone that will record audio for 5 seconds. The following table shows the test cases implemented for the recording feature.
 </p>
+
+| Test        | Acryonym                   | Functionality Tested  |
+|:------------|:---------------------------|:----------------------|
+| testH_RAB   | Recording Audio Button     | Sets the button with audio recorded from the user's microphone.  |
+| testI_CRB   | Click Recording Button     | Plays the audio button on the Configurator app.  |
+| testJ_SAR   | Save Audio Recording       | Saves the audio button.  |
+
+<p>
+</p>
+<br/>
+
+### Testing Custom
+<p>
+Testing the Custom feature required enlisting verbs, subjects and objects into the list and choosing each word to make a sentence. This feature is available through the simulator, but the addition of words is made in the configurator. The following table shows the test cases implemented for the custom feature.
+</p>
+
+| Test        | Acryonym                   | Functionality Tested  |
+|:------------|:---------------------------|:----------------------|
+| testN_SCF   | Set Custom Function        | Sets the "Custom Phrase List" with verbs, subjects and objects.  |
+| testO_OST   | Open Simulator Test        | Opens the simulator and checks for elements.  |
+| testP_CSP   | Create Sentence and Play   | Creates the sentence in the simulator and plays it.  |
+| testQ_STTS  | Save TTS                   | Saves the Configurator.  |
+
+_**Note that the Custom testing is not tested in its own class. It is tested in the TestTTSGui class.**_
