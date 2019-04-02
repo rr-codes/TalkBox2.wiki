@@ -103,5 +103,10 @@ History.getInstance().undo();
 </p>
 
 ## The Simulator
+The `SimulatorStage` is launched via `View > Open Simulator` from the `ConfigStage`. The stage has two main modes – default and custom – which are both associated with their respective custom `Button` class implementations. The two modes are toggled via the `Custom` toggle button.
+* **Default**: This mode uses a FlowPane of `SimButton`s, in which each button displays their respective names and graphics. When pressed, the audio plays and the frequency field of the button's `Entry` is incremented.
+* **Custom** This mode uses a FlowPane of `CustomPhraseButton`s. Each page in the pagination is associated with a part of speech as designated in the `ConfigStage`'s `Custom Phrase List`. Each button per page then corresponds to a data element in the list. The user selects a variety of these words, and a custom phrase is generated in real-time and displayed on the Simulator.
+
+![sim](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/sim.png)
 
 ## The Audio Wizard
