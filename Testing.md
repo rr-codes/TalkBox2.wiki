@@ -58,10 +58,10 @@ The test cases revolved around testing the specific nodes at certain instances o
 
 `testA_IAT1`
 
-<p>
+
 The `testA` shows that it is testing the first functionality of the app in its current state (testB tests the second functionality). The letters after the underscore (“_”) represents an acronym for the specific functionality being tested. In this case, `IAT1` is an acronym for “Initial Appearance Test 1”. The number represents the number of tests on the specific functionality and the first three letter describes the functionality. In case of confusion, the full name is also commented in the source code.
+<p>
 </p>
-<br/>
 <br/>
 
 # Test Implementation
@@ -71,14 +71,25 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
-| testA_IAT1  | Initial Appearance Test    | Empty/Non-Empty "Recent" ListView, Appearance of Buttons.  |
-| testA_IAT2  | Initial Appearance Test    | Empty/Non-Empty "Recent" ListView, Appearance of Buttons.  |
-| testA_IAT3  | Initial Appearance Test    | Empty/Non-Empty "Recent" ListView, Appearance of Buttons.  |
-| testB_SNT1  | Set Name Test    | Sets the name of the File.  |
-| testC_IDB1  | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
-| testC_IDB2  | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
-| testD_IDS1  | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
-| testD_IDS2  | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
+| testA_IAT   | Initial Appearance Test    | Empty/Non-Empty "Recent" ListView, Appearance of Buttons.  |
+| testB_SNT   | Set Name Test    | Sets the name of the File.  |
+| testC_IDB   | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
+| testD_IDS   | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
 
+### Testing TTS
 <p>
+Testing the TTS meant checking the audio for the different voices available provided by google's TTS API. The following table shows the test cases implemented for the TTS feature.
+</p>
+
+| Test        | Acryonym                   | Functionality Tested  |
+|:------------|:---------------------------|:----------------------|
+
+### Testing Import Audio
+<p>
+Testing the import audio feature involved having a local audio file provided by the Talkbox to implement into one of its buttons. The following table shows the test cases implemented for the import audio feature.
+</p>
+
+### Testing Recording
+<p>
+Testing the Recording requires the tester to have a read-to-use microphone that will record audio for 5 seconds. The following table shows the test cases implemented for the recording feature.
 </p>
