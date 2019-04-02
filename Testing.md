@@ -58,10 +58,16 @@ The test cases revolved around testing the specific nodes at certain instances o
 
 `testA_IAT1`
 
+<p>
 The `testA` shows that it is testing the first functionality of the app in its current state (testB tests the second functionality). The letters after the underscore (“_”) represents an acronym for the specific functionality being tested. In this case, `IAT1` is an acronym for “Initial Appearance Test 1”. The number represents the number of tests on the specific functionality and the first three letter describes the functionality. In case of confusion, the full name is also commented in the source code.
+</p>
+<br/>
+<br/>
 
 ## Test Implementation
+<p>
 As stated, TTS, recording and importing audio features were tested. However, as each of these classes went through the same file creation process, tests A through G were the same. The following displays tests A through G:
+</p>
 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
