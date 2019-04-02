@@ -1,7 +1,7 @@
 The app is organized in various classes and structures, with the levels of organization described below.
 
 ### Table of Contents
-* [Data Structure](data-structure)
+* [Data Structure](https://github.com/richardrobinson0924/TalkBox2/wiki/Design-Specification#data-structure)
 * [High Level Organization](high-level-organization)
 * [Individual Components](individual-components)
   * [The File Chooser](the-file-chooser)
