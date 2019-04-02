@@ -113,4 +113,6 @@ The `SimulatorStage` is launched via `View > Open Simulator` from the `ConfigSta
 The audio wizard is invoked when either a button whose `Entry == null` is clicked, or when a button is right clicked > `Change` is selected. In the wizard, the user goes through the following sequence:
 * The `IntroPane` is initially showed. Here, the user selects the method by which they wish to add audio.
   * `TTS`: If this option is selected, the Wizard advances to the `TTSPane`, in which the user enters a phrase and selects a voice. (If disconnected from internet, the default low quality voice is used and the option is disabled)
-  * `WAV File`: In the `WavFilePane`, the user can select a pre-existing compatible `*.wav` file
+  * `WAV File`: In the `WavFilePane`, the user can select a pre-existing compatible `*.wav` file to use
+  * `Record Audio`: In this pane, the user can directly record an audio clip by clicking the `Record` button, and clicking again stops the recording. The `Play` button plays back the recorded audio.
+* Once one of the previous three panes are completed, the `NamePane` is invoked. Here, the user selects a name to 
