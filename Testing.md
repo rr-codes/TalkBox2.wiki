@@ -143,9 +143,11 @@ Furthermore, the internet connection was either disabled or cut off during usage
 </p>
 All devices tested had a sufficient Java version installed. Beta software was not tested.
 
-
 <p>
 </p>
 <br/>
 
 # Coverage
+<p>
+For each varying parameter of the operating system configuration, code coverage was enacted on the TalkBox Software. All coverage of each case exceeded over 70%, with much of the remaining parts being either (1) error-checking and messages and (2) prompting save messages upon exiting. 
+</p>
