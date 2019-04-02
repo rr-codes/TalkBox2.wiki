@@ -86,11 +86,10 @@ Testing the TTS meant checking the audio for the different voices available prov
 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
-
-### Testing Import Audio
-<p>
-Testing the import audio feature involved having a local audio file provided by the Talkbox to implement into one of its buttons. The following table shows the test cases implemented for the import audio feature.
-</p>
+| Test        | Acryonym                   | Functionality Tested  |
+| Test        | Acryonym                   | Functionality Tested  |
+| Test        | Acryonym                   | Functionality Tested  |
+| Test        | Acryonym                   | Functionality Tested  |
 
 ### Testing Recording
 <p>
