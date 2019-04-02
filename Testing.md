@@ -22,3 +22,41 @@ There also exists a feature that allows users to **build sentences dynamically**
 <p>
 Each of the features that implemented audio into a TalkBox button were tested in their own class. The dynamic sentence building feature was tested in the TTS testing class.  
 </p>
+<br/>
+<br/>
+
+## Test Plan 
+<p>
+The software was extensively tested to try to exhaust as many possible situations as possible with the current features of the software. 
+</p>
+<p>
+The test cases that were implemented tested many of the functionality that exists when launching the talkbox on its first time. This includes going through the talkbox creation file, adding an audio with the TTS system, playing the audio file, and checking for existing nodes.
+</p>
+<p>
+An example test would move the cursor or the app’s focus to the specific testing node and its functionality would be tested. For example, a test to check the functionality of a button would move the cursor on the button and click it. There are also many other tests that would check for the instance of objects in the app. For example, when the app is first launched, there wouldn’t exist any recent talkbox file. Thus, a test for this would check if the ListView for the recent talkbox files is empty.
+</p>
+
+<p>
+In the tests that were implemented, the use of testfx (a testing library for javafx) was used. The use of some Hamcrest Matchers was also used. We set the order of the methods with
+</p>
+
+`“@FixMethodOrder(MethodSorters.NAME_ASCENDING)”` 
+<p>
+so that the order of tests would be performed in lexicographic order. Helper methods were also used such as:
+</p>
+
+`private <T extends Node> T lookfor(final String node) `
+<p>
+The method above searched for the node, by its String ID, from the “TestingNodes” class. If the node is not found at the specific instance of the app, an error is thrown. 
+</p>
+
+### Scope
+The test cases revolved around testing the specific nodes at certain instances of the app. This means that if a node is not currently displayed on the app, it cannot be tested. These nodes are found in multiple java classes (`SplashStage`, `CreateConfigWizard`, etc.) and a corresponding “`TestingNodes`” class was made for each one. 
+
+### Naming
+<p> The naming convention for each test is in the following format:</p>
+
+`testA_IAT1`
+
+The `testA` shows that it is testing the first functionality of the app in its current state (testB tests the second functionality). The letters after the underscore (“_”) represents an acronym for the specific functionality being tested. In this case, `IAT1` is an acronym for “Initial Appearance Test 1”. The number represents the number of tests on the specific functionality and the first three letter describes the functionality. In case of confusion, the full name is also commented in the source code.
+
