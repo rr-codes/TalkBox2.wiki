@@ -75,6 +75,9 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 | testB_SNT   | Set Name Test    | Sets the name of the File.  |
 | testC_IDB   | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
 | testD_IDS   | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
+| testE_GBF   | Go Back/Forward            | The "Previous" and "Next" buttons on the wizard.  |
+| testF_CSD   | Checking Storing Directory | Check functionality of browsing button  |
+| testG_CFE   | Check File Exists          | Checks if the File exists  |
 
 ### Testing TTS
 <p>
