@@ -120,4 +120,4 @@ The audio wizard is invoked when either a button whose `Entry == null` is clicke
 
 Once the user completes the Wizard, a new `Entry` is created and assigned to its corresponding button. 
 
-![wiz](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/ConfigStage.png)
+![wiz](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/configgggg.png)
