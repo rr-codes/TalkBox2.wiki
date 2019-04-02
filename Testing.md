@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 The TalkBox software has multiple features that allows users to customize the program to their liking. The number of buttons displayed as well as the number of sets can be customized. With each button, you can customize them in 1 of 3 features listed:
 1. ### TTS
 <p>
@@ -25,7 +25,7 @@ Each of the features that implemented audio into a TalkBox button were tested in
 <br/>
 <br/>
 
-## Test Plan 
+# Test Plan 
 <p>
 The software was extensively tested to try to exhaust as many possible situations as possible with the current features of the software. 
 </p>
@@ -64,7 +64,7 @@ The `testA` shows that it is testing the first functionality of the app in its c
 <br/>
 <br/>
 
-## Test Implementation
+# Test Implementation
 <p>
 As stated, TTS, recording and importing audio features were tested. However, as each of these classes went through the same file creation process, tests A through G were the same. The following displays tests A through G:
 </p>
@@ -79,3 +79,6 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 | testC_IDB2  | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
 | testD_IDS1  | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
 | testD_IDS2  | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
+
+<p>
+</p>
