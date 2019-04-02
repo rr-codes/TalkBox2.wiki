@@ -129,3 +129,23 @@ Testing the Custom feature required enlisting verbs, subjects and objects into t
 | testQ_STTS  | Save TTS                   | Saves the Configurator.  |
 
 _**Note that the Custom testing is not tested in its own class. It is tested in the TestTTSGui class.**_
+
+<p>
+</p>
+<br/>
+
+# Controlled Parameters
+<p>
+Due to a limited amount of resources, the TalkBox software could only be tested on a couple of hardware. Some of which included a MacBook Pro on MacOS 10.14.3, various Windows 8 and 10 machines, and Linux centOS and Ubuntu (the latter using a VM). All devices performed equally and as expected.
+</p>
+<p>
+Furthermore, the internet connection was either disabled or cut off during usage of the app. As some features of the app (specifically, the TTS Wizard) require a valid internet connection, the app will switch to an offline version if internet connection is not present. The offline version contains the maryTTS that will operate in the absence of Google's TTS API.
+</p>
+All devices tested had a sufficient Java version installed. Beta software was not tested.
+
+
+<p>
+</p>
+<br/>
+
+# Coverage
