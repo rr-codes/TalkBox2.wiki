@@ -121,3 +121,10 @@ The audio wizard is invoked when either a button whose `Entry == null` is clicke
 Once the user completes the Wizard, a new `Entry` is created and assigned to its corresponding button. 
 
 ![wiz](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/configgggg.png)
+
+# Sequence Diagram
+The most common user action would be configuring an audio button using the `AddAudioView`. In doing so, the following sequence of method calls occur: 
+
+![seq](https://github.com/richardrobinson0924/TalkBox2/blob/master/Images/njjkgg66g.png)
+
+As shown, the view creates instances of the various panes and executes them sequentially. Only one of `RecordingPane`, `TTSPane`, and 'RecordPane` instances are shown to the user, depending on the selection made in `IntroPane`. After the selected pane, the name of the audio is set and the image is chosen. The stage returns to ConfigStage.
