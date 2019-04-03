@@ -34,7 +34,7 @@ The TalkBox also allows users to record audio to be implemented into one of its 
 There also exists a feature that allows users to **build sentences dynamically** given the verb, subject and object. This is the "Custom" feature on the TalkBox. When these 3 are given, the user can choose to format the sentence in present, past, or future tense and play it. This feature does not implement the sentence into a button on the TalkBox. 
 
 <p>
-Each of the features that implemented audio into a TalkBox button were tested in their own class. The dynamic sentence building feature was tested in the TTS testing class.  
+Each of the features were tested in their own class (Except for the Import Existing Audio File).
 </p>
 <br/>
 <br/>
@@ -50,18 +50,37 @@ The test cases that were implemented tested many of the functionality that exist
 An example test would move the cursor or the app’s focus to the specific testing node and its functionality would be tested. For example, a test to check the functionality of a button would move the cursor on the button and click it. There are also many other tests that would check for the instance of objects in the app. For example, when the app is first launched, there wouldn’t exist any recent talkbox file. Thus, a test for this would check if the ListView for the recent talkbox files is empty.
 </p>
 
+### Dependencies 
 <p>
-In the tests that were implemented, the use of testfx (a testing library for javafx) was used. The use of some Hamcrest Matchers was also used. We set the order of the methods with
+The following libraries were used for testing:
+</p>
+
+`org.hamcrest.hamcrest-all:1.3` <br/>
+`org.hamcrest.hamcrest-all:1.3` <br/>
+`org.junit.jupiter:junit-jupiter-api:5.5.0-M1` <br/>
+`org.junit.platform:junit-platform-commons:1.5.0-M1` <br/>
+`org.testfx:testfx-core:4.0.15-alpha` <br/>
+`org.testfx:testfx-junit:4.0.15-alpha`
+
+<p>
+We set the order of the methods with:
 </p>
 
 `“@FixMethodOrder(MethodSorters.NAME_ASCENDING)”` 
 <p>
-so that the order of tests would be performed in lexicographic order. Helper methods were also used such as:
+so that the order of tests would be performed in lexicographic order.
 </p>
 
-`private <T extends Node> T lookfor(final String node) `
+### Helper Methods 
 <p>
-The method above searched for the node, by its String ID, from the “TestingNodes” class. If the node is not found at the specific instance of the app, an error is thrown. 
+Helper methods were also used such as:
+</p>
+
+`private <T extends Node> T lookfor(final String node) ` and <br/>
+`writeText(String text)`
+
+<p>
+The first method above searched for the node, by its String ID, from the “TestingNodes” class. If the node is not found at the specific instance of the app, an error is thrown. The second method automated the keyboard being pressed given the string of characters. 
 </p>
 
 ### Scope
@@ -86,7 +105,8 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
 | testA_IAT   | Initial Appearance Test    | Empty/Non-Empty "Recent" ListView, Appearance of Buttons.  |
-| testB_SNT   | Set Name Test    | Sets the name of the File.  |
+| testB_SNF   | Set Name Foobar    | Sets the name of the Test File.  |
+| testB_SON   | Set "Enablers" On    | Enables an extra swap button on the simulator ("Previous" button).  |
 | testC_IDB   | Increment/Decrement Buttons    | Tests the increment and decrement functions to increase/decrease number of buttons.  |
 | testD_IDS   | Increment/Decrement Sets   | Tests the increment and decrement functions to increase/decrease number of sets.  |
 | testE_GBF   | Go Back/Forward            | The "Previous" and "Next" buttons on the wizard.  |
@@ -109,7 +129,7 @@ Testing the TTS meant checking the audio for the different voices available prov
 | testJ_TTS   | Text-To-Speech             | Tests the "Previous" and "Next" buttons on the wizard.  |
 | testK_PAB   | Play Audio Button          | Plays the audio button on the Configurator app.  |
 | testL_STTS  | Save TTS                   | Saves the audio button.  |
-| testM_TTS   | Text-To-Speech             | Tests the different voices available.  |
+|... | More Text-To-Speech...             | Tests the different voices available. (Male 1-3) (Female 1-3)  |
 
 <p>
 </p>
