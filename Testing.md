@@ -7,7 +7,7 @@ The TalkBox software has multiple features that were tested vigourously.
     * [Helper Methods](#Helper-Methods)
     * [Scope](#Scope)
     * [Naming](#Naming)
-    * [Non-Tested features](#Non-Test-features)
+    * [Non-Tested features](#Non-Tested-features)
 * [Test Implementation](#Test-Implementation)
     * [Testing TTS](#Testing-TTS)
     * [Testing Recording](#Testing-Recording)
