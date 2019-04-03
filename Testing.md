@@ -3,8 +3,11 @@ The TalkBox software has multiple features that were tested vigourously.
 ### Table of Contents
 * [Introduction](#Introduction)
 * [Test Plan](#Test-Plan)
+    * [Dependencies](#Dependencies)
+    * [Helper Methods](#Helper-Methods)
     * [Scope](#Scope)
     * [Naming](#Naming)
+    * [Non-Tested features](#Non-Test-features)
 * [Test Implementation](#Test-Implementation)
     * [Testing TTS](#Testing-TTS)
     * [Testing Recording](#Testing-Recording)
@@ -19,7 +22,7 @@ The TalkBox has many customizable features. The number of buttons displayed as w
 By providing a word or a phrase, the TalkBox generates a voice using google’s TTS API to say the word or phrase (1 of 6 voices can be chosen for each word or phrase). This feature supports both an online and offline version (maryTTS).
 </p>
 
-2. ### Importing xisting audio file
+2. ### Importing Existing Audio file
 <p>
 By providing an existing audio file, the TalkBox can integrate the audio file’s audio into one of its buttons.
 </p>
@@ -50,6 +53,10 @@ The test cases that were implemented tested many of the functionality that exist
 An example test would move the cursor or the app’s focus to the specific testing node and its functionality would be tested. For example, a test to check the functionality of a button would move the cursor on the button and click it. There are also many other tests that would check for the instance of objects in the app. For example, when the app is first launched, there wouldn’t exist any recent talkbox file. Thus, a test for this would check if the ListView for the recent talkbox files is empty.
 </p>
 
+The order of the methods were defined in **lexicographical order** by adding the following before the test class:
+
+`“@FixMethodOrder(MethodSorters.NAME_ASCENDING)”` 
+
 ### Dependencies 
 <p>
 The following libraries were used for testing:
@@ -61,15 +68,6 @@ The following libraries were used for testing:
 `org.junit.platform:junit-platform-commons:1.5.0-M1` <br/>
 `org.testfx:testfx-core:4.0.15-alpha` <br/>
 `org.testfx:testfx-junit:4.0.15-alpha`
-
-<p>
-We set the order of the methods with:
-</p>
-
-`“@FixMethodOrder(MethodSorters.NAME_ASCENDING)”` 
-<p>
-so that the order of tests would be performed in lexicographic order.
-</p>
 
 ### Helper Methods 
 <p>
@@ -93,13 +91,13 @@ The test cases revolved around testing the specific nodes at certain instances o
 
 
 The `testA` shows that it is testing the first functionality of the app in its current state (testB tests the second functionality). The letters after the underscore (“_”) represents an acronym for the specific functionality being tested. In this case, `IAT1` is an acronym for “Initial Appearance Test 1”. The number represents the number of tests on the specific functionality and the first three letter describes the functionality. In case of confusion, the full name is also commented in the source code.
+
+### Non-Tested features 
+The Import Existing Audio file feature was not tested due to lack of planning and time.
+
 <p>
 </p>
 <br/>
-
-### Non-Tested classes 
-The Import Existing Audio file feature 
-
 
 # Test Implementation
 <p>
