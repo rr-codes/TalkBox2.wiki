@@ -19,7 +19,7 @@ The TalkBox has many customizable features. The number of buttons displayed as w
 By providing a word or a phrase, the TalkBox generates a voice using google’s TTS API to say the word or phrase (1 of 6 voices can be chosen for each word or phrase). This feature supports both an online and offline version (maryTTS).
 </p>
 
-2. ### Importing existing audio file
+2. ### Importing xisting audio file
 <p>
 By providing an existing audio file, the TalkBox can integrate the audio file’s audio into one of its buttons.
 </p>
@@ -97,6 +97,10 @@ The `testA` shows that it is testing the first functionality of the app in its c
 </p>
 <br/>
 
+### Non-Tested classes 
+The Import Existing Audio file feature 
+
+
 # Test Implementation
 <p>
 As stated, TTS, recording and importing audio features were tested. However, as each of these classes went through the same file creation process, tests A through G were the same. The following displays tests A through G:
@@ -152,15 +156,15 @@ Testing the Recording requires the tester to have a read-to-use microphone that 
 
 ### Testing Custom
 <p>
-Testing the Custom feature required enlisting verbs, subjects and objects into the list and choosing each word to make a sentence. This feature is available through the simulator, but the addition of words is made in the configurator. The following table shows the test cases implemented for the custom feature.
+Testing the Custom feature required enlisting verbs, subjects and objects into the list and choosing each word to make a sentence. This feature is available through the simulator, but the addition of words is made in the configurator "Custom Phrase List" under the "View" menu. The following table shows the test cases implemented for the custom feature.
 </p>
 
 | Test        | Acryonym                   | Functionality Tested  |
 |:------------|:---------------------------|:----------------------|
-| testN_SCF   | Set Custom Function        | Sets the "Custom Phrase List" with verbs, subjects and objects.  |
-| testO_OST   | Open Simulator Test        | Opens the simulator and checks for elements.  |
-| testP_CSP   | Create Sentence and Play   | Creates the sentence in the simulator and plays it.  |
-| testQ_STTS  | Save TTS                   | Saves the Configurator.  |
+| testH_SCF   | Set Custom Function        | Sets the "Custom Phrase List" with verbs, subjects and objects.  |
+| testI_OST   | Open Simulator Test        | Opens the simulator and checks for elements.  |
+| testJ_CSP   | Create Sentence and Play   | Creates the sentence in the simulator and plays it.  |
+| testK_STTS  | Save TTS                   | Saves the Configurator.  |
 
 _**Note that the Custom testing is not tested in its own class. It is tested in the TestTTSGui class.**_
 
