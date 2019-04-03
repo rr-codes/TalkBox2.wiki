@@ -120,6 +120,8 @@ As stated, TTS, recording and importing audio features were tested. However, as 
 <br/>
 
 ### Testing TTS
+Class: `TestTTSGui` 
+
 <p>
 Testing the TTS meant checking the audio for the different voices available provided by google's TTS API. The following table shows the test cases implemented for the TTS feature.
 </p>
@@ -138,6 +140,8 @@ Testing the TTS meant checking the audio for the different voices available prov
 <br/>
 
 ### Testing Recording
+Class: `TestRecordingGui` 
+
 <p>
 Testing the Recording requires the tester to have a read-to-use microphone that will record audio for 5 seconds. The following table shows the test cases implemented for the recording feature.
 </p>
@@ -153,6 +157,8 @@ Testing the Recording requires the tester to have a read-to-use microphone that 
 <br/>
 
 ### Testing Custom
+Class: `TestCustomGui` 
+
 <p>
 Testing the Custom feature required enlisting verbs, subjects and objects into the list and choosing each word to make a sentence. This feature is available through the simulator, but the addition of words is made in the configurator "Custom Phrase List" under the "View" menu. The following table shows the test cases implemented for the custom feature.
 </p>
@@ -163,8 +169,6 @@ Testing the Custom feature required enlisting verbs, subjects and objects into t
 | testI_OST   | Open Simulator Test        | Opens the simulator and checks for elements.  |
 | testJ_CSP   | Create Sentence and Play   | Creates the sentence in the simulator and plays it.  |
 | testK_STTS  | Save TTS                   | Saves the Configurator.  |
-
-_**Note that the Custom testing is not tested in its own class. It is tested in the TestTTSGui class.**_
 
 <p>
 </p>
