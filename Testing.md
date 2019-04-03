@@ -5,7 +5,7 @@ The TalkBox software has multiple features that were tested vigourously.
 * [Test Plan](#Test-Plan)
     * [Scope](#Scope)
     * [Naming](#Naming)
-* [Test Implementation](Test-Implementation)
+* [Test Implementation](#Test-Implementation)
     * [Testing TTS](#Testing-TTS)
     * [Testing Recording](#Testing-Recording)
     * [Testing Custom](#Testing-Custom)
